@@ -1,6 +1,9 @@
 import axios from 'axios';
 
-const base = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const rawBase =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV ? 'http://localhost:5000' : 'https://ats-backend-wn6z.onrender.com');
+const base = rawBase.replace(/\/+$/, '');
 const api = axios.create({ baseURL: base + '/api' });
 
 api.interceptors.request.use((c) => {
