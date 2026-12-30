@@ -104,7 +104,7 @@ export default function Login() {
             <FieldError>{fields.password}</FieldError>
           </div>
           <button className="primary" style={{ width: '100%' }} disabled={busy}>{busy ? 'Signing in…' : 'Sign in'}</button>
-          <p className="hint">Demo after seeding: admin@ats.com / admin123 · trainer@ats.com / trainer123 · rahul@ats.com / trainee123</p>
+          {/* <p className="hint">Demo after seeding: admin@ats.com / admin123 · trainer@ats.com / trainer123 · rahul@ats.com / trainee123</p> */}
         </form>
       </section>
     </div>
